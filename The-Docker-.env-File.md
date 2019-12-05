@@ -18,6 +18,9 @@ A majority of the enviroment variables are used for the docker services that are
 | **EMAIL** | Email address of maintainer of SSL Certs | itGuy@gmail.com |
 
 All environment variables for [microsoft/mssql-server-linux] (https://hub.docker.com/_/microsoft-mssql-server)
+
 SideNote: Microsoft changed their image name so different name but same variables
+
 All environment variables for [linuxserver/letsencrypt](https://hub.docker.com/r/linuxserver/letsencrypt/)
+
 All environment variables for [watchtower](https://containrrr.github.io/watchtower/arguments/)
