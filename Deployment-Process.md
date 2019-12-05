@@ -1,23 +1,10 @@
 # Deploying TCS
 
+### Helpful Links
+
 [Deployment Diagram](https://drive.google.com/open?id=17qzPnlc7n_bb96ZpMGPbyVufibGm8vxI)
 
-## .env File
-
-| Name | Purpose | Example Usage |
-| ---- | ------- | ------------- |
-| **ACCEPT_EULA** | Accept SQL Server License Agreement | 'Y' |
-| **SA_Password** | SQL Server SA Account Password | Developer@90 |
-| **Db:connectionString** | Connection String to SQL Server Container | Server=tcs-db;Database=tcs;User id=SA;Password=Develop@90 |
-| **ASPNETCORE_ENVIRONMENT** | Running Environment for TCS .net core web api, Will use banner when ran in PRODUCTION | PRODUCTION |
-| **REACT_APP_BACKEND** | URL of the TCS web api, MUST end in '/api/' | https://tcs.wvup.edu/api/ |
-| **REACT_APP_TOKEN** | Used to pull out session token from local-storage | SecretToken |
-| **URL** | Domain of the server that is receiving an SSL cert | wvup.edu |
-| **VALIDATION** | The Kind of SSL Cert Validation that will be performed by LetsEncrypt Container | http |
-| **STAGING** | Boolean value of if this is a staging server | FALSE |
-| **ONLY_SUBDOMAINS** | Boolean value if letsencrypt should issue certs for only the subdomains or not | TRUE |
-| **SUBDOMAINS** | A list or single value of subdomains to issue certs for | tcs |
-| **EMAIL** | Email address of maintainer of SSL Certs | itGuy@gmail.com |
+Refer to the [Docker .env file](https://github.com/LeviButcher/wvup-tcs/wiki/The-Docker-.env-File) page for an explanation of all variables.
 
 ## Example of Production .env file being used on server at tcs.wvup.edu
 ACCEPT_EULA=Y
