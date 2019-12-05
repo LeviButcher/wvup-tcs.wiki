@@ -47,3 +47,5 @@ SUBDOMAINS=tcs
 
 EMAIL=itGuy@wvup.edu
 
+# Useful Docker Commands
+`docker-compose down` will stop the containers all at once if ran beside the compose file
