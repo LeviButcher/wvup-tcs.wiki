@@ -10,9 +10,9 @@ A majority of the enviroment variables are used for the docker services that are
 | **ASPNETCORE_ENVIRONMENT** | Running Environment for TCS .net core web api, Will use banner when ran in PRODUCTION | PRODUCTION |
 | **REACT_APP_BACKEND** | URL of the TCS web api, MUST end in '/api/' | https://tcs.wvup.edu/api/ |
 | **REACT_APP_TOKEN** | Used to pull out session token from local-storage | SecretToken |
-| **URL** | Domain of the server that is receiving an SSL cert | wvup.edu |
+| **URL** | Domain name that will be issued a cert | wvup.edu |
 | **VALIDATION** | The Kind of SSL Cert Validation that will be performed by LetsEncrypt Container | http |
-| **STAGING** | Boolean value of if this is a staging server | FALSE |
+| **STAGING** | Boolean value if this is a staging server | FALSE |
 | **ONLY_SUBDOMAINS** | Boolean value if letsencrypt should issue certs for only the subdomains or not | TRUE |
 | **SUBDOMAINS** | A list or single value of subdomains to issue certs for | tcs |
 | **EMAIL** | Email address of maintainer of SSL Certs | itGuy@gmail.com |
