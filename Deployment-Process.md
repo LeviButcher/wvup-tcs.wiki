@@ -23,9 +23,9 @@ Check for successful deployment by going to https://tcs.wvup.edu and you should 
 ## Example of Production .env file being used on server at tcs.wvup.edu
 ACCEPT_EULA=Y
 
-SA_PASSWORD=SUPERSECUREPASSWORD@90
+SA_PASSWORD=SUPERSECUREPASSWORD@9000
 
-Db:connectionString=Server=tcs-db;Database=tcs;User Id=SA;Password=SUPERSECUREPASSWORD@90
+Db:connectionString=Server=tcs-db;Database=tcs;User Id=SA;Password=SUPERSECUREPASSWORD@9000
 
 AppSettings:Secret=randomGUID_d1e275af-4c9d-4acf-aafd-8aa45161ab62
 
