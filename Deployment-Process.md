@@ -6,9 +6,10 @@
 
 Refer to the [Docker .env file](https://github.com/LeviButcher/wvup-tcs/wiki/The-Docker-.env-File) page for an explanation of all variables.
 
-# Steps for Deployment on server tcs.wvup.edu
+# Steps for Production Deployment on server tcs.wvup.edu
 1. Clone this repo into a directory on the server
 1. Create a file called '.env' at root of project directory (Must be next to docker-compose.Production.yml file)
+1. Open the .env file and fill in with the [required variables]()
 1. Make the following directory structure at the root of the app -> config/nginx/site-confs
 1. Copy the file nginx/devtcs.levibutcher.com.conf to nginx/tcs.wvup.edu
 1. Open nginx/tcs.wvup.edu and change anywhere that has devtcs.levibutcher.com with tcs.wvup.edu
