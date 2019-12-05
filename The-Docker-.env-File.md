@@ -1,12 +1,13 @@
 # Explanation of all Variables
 
-A majority of the enviroment variables are used for the docker services that are not the tcs-frontend or tcs-service.
+A majority of the environment variables are used for the docker services that are not the tcs-frontend or tcs-service.
 
 | Name | Purpose | Example Usage |
 | ---- | ------- | ------------- |
 | **ACCEPT_EULA** | Accept SQL Server License Agreement | 'Y' |
 | **SA_Password** | SQL Server SA Account Password | Developer@90 |
 | **Db:connectionString** | Connection String to SQL Server Container | Server=tcs-db;Database=tcs;User id=SA;Password=Develop@90 |
+| **AppSettings:Secret** | The encryption key for encrypting user's passwords, Must be at least 15 characters | SuperLongSecretCauseIfNotItWillBreak |
 | **ASPNETCORE_ENVIRONMENT** | Running Environment for TCS .net core web api, Will use banner when ran in PRODUCTION | PRODUCTION |
 | **REACT_APP_BACKEND** | URL of the TCS web api, MUST end in '/api/' | https://tcs.wvup.edu/api/ |
 | **REACT_APP_TOKEN** | Used to pull out session token from local-storage | SecretToken |
