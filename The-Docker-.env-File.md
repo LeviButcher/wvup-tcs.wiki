@@ -7,10 +7,10 @@ A majority of the environment variables are used for the docker services that ar
 | **ACCEPT_EULA** | Accept SQL Server License Agreement | 'Y' |
 | **SA_Password** | SQL Server SA Account Password | Developer@90 |
 | **Db:connectionString** | Connection String to SQL Server Container | Server=tcs-db;Database=tcs;User id=SA;Password=Develop@90 |
-| **AppSettings:Secret** | The encryption key for encrypting user's passwords, Must be at least 15 characters | SuperLongSecretCauseIfNotItWillBreak |
+| **AppSettings:Secret** | The encryption key for encrypting JWT tokens Must be at least 32 characters | SuperSecretKeythatnoonewillEverKnow |
 | **ASPNETCORE_ENVIRONMENT** | Running Environment for TCS .net core web api, Will use banner when ran in PRODUCTION | PRODUCTION |
 | **REACT_APP_BACKEND** | URL of the TCS web api, MUST end in '/api/' | https://tcs.wvup.edu/api/ |
-| **REACT_APP_TOKEN** | Used to pull out session token from local-storage | SecretToken |
+| **REACT_APP_TOKEN** | Used to pull out the JWT token from local-storage | SecretToken |
 | **URL** | Domain name that will be issued a cert | wvup.edu |
 | **VALIDATION** | The Kind of SSL Cert Validation that will be performed by LetsEncrypt Container | http |
 | **STAGING** | Boolean value if this is a staging server | FALSE |
