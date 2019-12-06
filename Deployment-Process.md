@@ -11,10 +11,13 @@ Refer to the [Docker .env file](https://github.com/LeviButcher/wvup-tcs/wiki/The
 1. Clone this repo into a directory on the server
 1. Create a file called '.env' at root of project directory (Must be next to docker-compose.Production.yml file)
 1. Open the .env file and fill in with the [required variables](https://github.com/LeviButcher/wvup-tcs/wiki/Deployment-Process#example-of-production-env-file-being-used-on-server-at-tcswvupedu)
-1. Make the following directory structure at the root of the app -> config/nginx/site-confs
-1. Copy the file nginx/devtcs.levibutcher.com.conf to nginx/tcs.wvup.edu
+1. Make a copy of nginx/devtcs.levibutcher.com.conf and rename that copy nginx/tcs.wvup.edu
+  * `cp nginx/devtcs.levibutcher.com.conf nginx/tcs.wvup.edu`
 1. Open nginx/tcs.wvup.edu and change anywhere that has 'devtcs.levibutcher.com' with 'tcs.wvup.edu'
+1. Make the following directory structure at the root of the app -> config/nginx/site-confs
+  * `mkdir -p config/nginx/site-confs`
 1. Copy the file nginx/tcs.wvup.edu into config/nginx/site-confs
+  * `cp nginx/tcs.wvup.edu config/nginx/site-confs`
 1. Run docker-compose -f docker-compose.Production.yml -d
 
 Check for successful deployment by going to https://tcs.wvup.edu and you should see the Welcome screen for signing in.
