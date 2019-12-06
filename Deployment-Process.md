@@ -21,7 +21,7 @@ Refer to the [Docker .env file](https://github.com/LeviButcher/wvup-tcs/wiki/The
 1. Run `docker-compose -f docker-compose.Production.yml -d`
 
 Check for successful deployment by going to https://tcs.wvup.edu and you should see the Welcome screen for signing in.
-
+You may see 'nginx bad gateway' if you check immediately, give it a minute for everything to spin up and refresh the page. 
 
 ## Example of Production .env file being used on server at tcs.wvup.edu
 ```Properties
