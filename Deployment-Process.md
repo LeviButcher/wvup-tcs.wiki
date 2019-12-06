@@ -24,6 +24,7 @@ Check for successful deployment by going to https://tcs.wvup.edu and you should 
 
 
 ## Example of Production .env file being used on server at tcs.wvup.edu
+```Properties
 ACCEPT_EULA=Y
 
 SA_PASSWORD=SUPERSECUREPASSWORD@9000
@@ -49,6 +50,6 @@ ONLY_SUBDOMAINS=TRUE
 SUBDOMAINS=tcs
 
 EMAIL=itGuy@wvup.edu
-
+```
 ## Useful Docker Commands
 `docker-compose down` will stop the containers all at once if ran beside the compose file
