@@ -6,7 +6,6 @@
 
 Refer to the [Docker .env file](https://github.com/LeviButcher/wvup-tcs/wiki/The-Docker-.env-File) page for an explanation of all variables.
 
-
 # Steps for Production Deployment on server tcs.wvup.edu
 1. Clone this repo into a directory on the server
 1. Create a file called '.env' at root of project directory (Must be next to docker-compose.Production.yml file)
