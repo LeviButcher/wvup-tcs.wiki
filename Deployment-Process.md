@@ -18,7 +18,7 @@ Refer to the [Docker .env file](https://github.com/LeviButcher/wvup-tcs/wiki/The
   * `mkdir -p config/nginx/site-confs`
 1. Copy the file nginx/tcs.wvup.edu into config/nginx/site-confs
   * `cp nginx/tcs.wvup.edu config/nginx/site-confs`
-1. Run docker-compose -f docker-compose.Production.yml -d
+1. Run `docker-compose -f docker-compose.Production.yml -d`
 
 Check for successful deployment by going to https://tcs.wvup.edu and you should see the Welcome screen for signing in.
 
