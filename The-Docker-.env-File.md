@@ -9,6 +9,9 @@ A majority of the environment variables are used for the docker services that ar
 | **Db:connectionString** | Connection String to SQL Server Container | Server=tcs-db;Database=tcs;User id=SA;Password=Develop@90 |
 | **AppSettings:Secret** | The encryption key for encrypting JWT tokens Must be at least 32 characters | SuperSecretKeythatnoonewillEverKnow |
 | **ASPNETCORE_ENVIRONMENT** | Running Environment for TCS .net core web api, Will use banner when ran in PRODUCTION | PRODUCTION |
+| **banner:user** | Username used to connect to the Banner Api | banner_user |
+| **banner:password** | Password for user connecting to the Banner Api | password@90 |
+| **banner:api** | URL where the banner api is located at | https://banner.wvup.edu - 'Not the real url' |
 | **REACT_APP_BACKEND** | URL of the TCS web api, MUST end in '/api/' | https://tcs.wvup.edu/api/ |
 | **REACT_APP_TOKEN** | Used to pull out the JWT token from local-storage | SecretToken |
 | **URL** | Domain name that will be issued a cert | wvup.edu |
