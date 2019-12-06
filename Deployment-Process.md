@@ -35,6 +35,12 @@ AppSettings:Secret=randomGUID_d1e275af-4c9d-4acf-aafd-8aa45161ab62
 
 ASPNETCORE_ENVIRONMENT=PRODUCTION
 
+banner:user=16346879
+
+banner:password=4687975431
+
+banner:api=https://banner.wvup.edu
+
 REACT_APP_BACKEND=https://tcs.wvup.edu/api/
 
 REACT_APP_TOKEN=secretToken_4134678
