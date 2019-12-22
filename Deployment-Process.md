@@ -25,11 +25,13 @@ You may see 'nginx bad gateway' if you check immediately, give it a minute for e
 
 ## Example of Production .env file being used on server at tcs.wvup.edu
 ```Properties
-ACCEPT_EULA=Y
+POSTGRES_USER=SA
 
-SA_PASSWORD=SUPERSECUREPASSWORD@9000
+POSTGRES_PASSWORD=SUPERSECUREPASSWORD@9000
 
-Db:connectionString=Server=tcs-db;Database=tcs;User Id=SA;Password=SUPERSECUREPASSWORD@9000
+POSTGRES_DB=tcs
+
+Db:connectionString=Host=tcs-db;Database=tcs;Username=SA;Password=SUPERSECUREPASSWORD@9000
 
 AppSettings:Secret=randomGUID_d1e275af-4c9d-4acf-aafd-8aa45161ab62
 
