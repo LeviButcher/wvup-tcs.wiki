@@ -4,9 +4,10 @@ A majority of the environment variables are used for the docker services that ar
 
 | Name | Purpose | Example Usage |
 | ---- | ------- | ------------- |
-| **ACCEPT_EULA** | Accept SQL Server License Agreement | 'Y' |
-| **SA_Password** | SQL Server SA Account Password | Developer@90 |
-| **Db:connectionString** | Connection String to SQL Server Container | Server=tcs-db;Database=tcs;User id=SA;Password=Develop@90 |
+| **POSTGRES_USER** | The name of the Postgres user that will be created when docker-compose is ran | 'TCS' |
+| **POSTGRES_PASSWORD** | The password for the POSTGRES_USER that will be created | Developer@90 |
+| **POSTGRES_DB** | The name of the database that will be create when docker-compose is ran | tcs |
+| **Db:connectionString** | Connection String to the Postgres Container | Host=tcs-db;Database=tcs-db;Username=SA;Password=Develop@90 |
 | **AppSettings:Secret** | The encryption key for encrypting JWT tokens Must be at least 32 characters | SuperSecretKeythatnoonewillEverKnow |
 | **ASPNETCORE_ENVIRONMENT** | Running Environment for TCS .net core web api, Will use banner when ran in PRODUCTION | PRODUCTION |
 | **banner:user** | Username used to connect to the Banner Api | banner_user |
@@ -21,9 +22,7 @@ A majority of the environment variables are used for the docker services that ar
 | **SUBDOMAINS** | A list or single value of subdomains to issue certs for | tcs |
 | **EMAIL** | Email address of maintainer of SSL Certs | itGuy@gmail.com |
 
-All environment variables for [microsoft/mssql-server-linux] (https://hub.docker.com/_/microsoft-mssql-server)
-
-SideNote: Microsoft changed their image name so different name but same variables
+All environment variables for [postgres](https://hub.docker.com/_/postgres)
 
 All environment variables for [linuxserver/letsencrypt](https://hub.docker.com/r/linuxserver/letsencrypt/)
 
