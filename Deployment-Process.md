@@ -6,6 +6,8 @@
 
 Refer to the [Docker .env file](https://github.com/LeviButcher/wvup-tcs/wiki/The-Docker-.env-File) page for an explanation of all variables.
 
+**Important:** While setting things up, Keep the env var `STAGING` set to true. Until you know everything is working (Being able to reach the frontend). Letencrypt has a rate limit for the number of times you can request a certificate, while testing you may reach that limit but you are fine as long as `STAGING=TRUE` in the .env file
+
 # Steps for Production Deployment on server tcs.wvup.edu
 1. Clone this repo into a directory on the server
 1. Create a file called '.env' at root of project directory (Must be next to docker-compose.Production.yml file)
