@@ -60,7 +60,11 @@ SUBDOMAINS=tcs
 EMAIL=itGuy@wvup.edu
 ```
 ## Useful Docker Commands
+
 `docker-compose down` will stop the containers all at once if ran beside the compose file
+
 `docker network prune` will remove all unused networks from docker. (Sometimes the network created by compose isn't remove so this will remove it)
+
 `docker container prune` will remove all unused containers. (Sometimes a container will be dangling, this will remove it)
+
 `docker volume prune` will remove all unused volumes. (This will wipe out the database so be careful here, but if you need to wipe it, this is what you should run.)
