@@ -67,4 +67,4 @@ EMAIL=itGuy@wvup.edu
 
 `docker container prune` will remove all unused containers. (Sometimes a container will be dangling, this will remove it)
 
-`docker volume prune` will remove all unused volumes. (This will wipe out the database so be careful here, but if you need to wipe it, this is what you should run.)
+`docker volume prune` will remove all unused volumes. (This will wipe out the database so be careful here, but if you need to wipe it this is what you should run.)
