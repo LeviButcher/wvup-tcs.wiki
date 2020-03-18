@@ -165,15 +165,37 @@ If the same Class Tour is coming to the center, ensure you use the same name. If
 1. Enter a start date and end date that is within the time frame that you want to see class tours for
 1. The results will be displayed in a table below, if there are a lot of results, you can page through them with the next and prev button
 
-### Creating a Sign In
+### Creating a Sign In Record
+
+If someone did not sign in using the kiosk, then TCS Employees will need to follow these steps to create a sign in
+
+1. Navigate to /dashboard (If not signed in, please do so now)
+1. Select Lookups -> Sign In on the left hand side of the screen
+1. Select Create Sign In in the Additional Actions Box
+1. Enter the email of the student or teacher you wish to create a sign in record for (Card swipe also works on this page)
+1. A form will load, you will need to enter in the date/time of the sign in and the semester it took place
+1. If the person is a student, you will also need to choose 1 or more reasons for visiting and 1 or more classes
+   1. The class for a student will be ALL the classes the student has ever used to sign in with and their current schedule
+   1. Also, be sure you select the correct semester that falls within the dates you have chosen.
+1. Fill out the form correctly then submit the form
+1. Rejoice! You have created a sign in record
 
 ### Updating a Sign In
+
+1. Navigate to /dashboard (If not signed in, please do so now)
+1. Select Lookups -> Sign In on the left hand side of the screen
+1. You must find the Sign In you wish to update using the lookup field presented in the sign in look up form
+1. Change the start and end date and other fields until you find the sign in you want in the results (For help searching for a Sign In, look at Sign In Lookup Scenario)
+1. Once the sign in you want to update is found, select the gear icon in the row associated with the sign in
+1. You will be presented with a form that will allow you to change any data about the sign in record (Such as In time)
+1. Change the data you want then submit the form
+1. Rejoice! You have updated a sign in record
 
 ### Deleting a Sign In
 
 ### Downloading a Semesters Sign Ins
 
-### Session Look up Scenarios
+### Sign In Look up Scenarios
 
 Walk though different ways of looking up a sessions in the system
 
